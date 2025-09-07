@@ -1,0 +1,28 @@
+.bg-red{
+    background-color: red;
+    color: white;
+    font-size: 32px;
+    display: inline;
+}
+
+.bg-green{
+    background-color: green;
+    color: white;
+    font-size: 21px;
+    display: inline-block
+}
+    
+.bg-black{
+    background-color: grey;
+    color: red;
+    font-size: 23px;
+    display: inline;
+
+}
+
+.bg-yellow{
+    background-color: violet;
+    color: yellow;
+    font-size: 23px;
+    display: inline;
+}
